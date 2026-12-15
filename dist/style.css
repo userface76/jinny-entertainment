@@ -2,3 +2,5 @@
 
 
 .region-picker{grid-column:1/-1;min-width:0;margin:0;padding:0;border:0}.region-picker legend{font-weight:700;margin-bottom:10px}.region-selects{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}.region-picker small,.budget-hint{display:block;margin-top:6px;line-height:1.5}.budget-hint{color:var(--purple)}.region-picker select:disabled{background:#f4f1fb;color:#696372;cursor:not-allowed}.region-picker label{min-width:0}.region-picker select{width:100%;min-width:0}@media(max-width:380px){.region-selects{grid-template-columns:1fr}}
+
+.membership-banner{display:flex;gap:30px;align-items:center;justify-content:space-between;background:#f4f1fb;border:1px solid #e4dcf6;border-radius:20px;margin:25px auto;padding-top:30px;padding-bottom:30px}.membership-banner h2{font-size:30px}.membership-banner p{margin-bottom:0}@media(max-width:700px){.membership-banner{margin:20px 6%;display:block;padding:25px}.membership-banner h2{font-size:27px}.membership-banner .button{margin-top:20px}}
